@@ -4,8 +4,24 @@
     "Offense": "RET THEFT/DISP MERCH/>$300"
   },
   {
+    "FileName": "R35334_1.jpg",
+    "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
+  },
+  {
     "FileName": "R36058_1.jpg",
     "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "R37172_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "R37602_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
+  },
+  {
+    "FileName": "R37807_1.jpg",
+    "Offense": "DRIVING RVK/SUSP DUI/SSS 4-9"
   },
   {
     "FileName": "R38898_1.jpg",
@@ -16,8 +32,68 @@
     "Offense": "METH DELIVERY/5<15 GRAMS"
   },
   {
+    "FileName": "R39373_1.jpg",
+    "Offense": "POSSESSION OF METH/15<100GRAMS"
+  },
+  {
+    "FileName": "R39426_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R39925_1.jpg",
+    "Offense": "METH DELIVERY<5 GRAMS"
+  },
+  {
+    "FileName": "R76120_1.jpg",
+    "Offense": "METH DELIVERY/5<15 GRAMS"
+  },
+  {
+    "FileName": "R76152_1.jpg",
+    "Offense": "DRIVING RVK/SUSP DUI/SSS 4-9"
+  },
+  {
     "FileName": "R77684_1.jpg",
     "Offense": "RESIDENTIAL BURGLARY"
+  },
+  {
+    "FileName": "R77746_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "R78003_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R78605_1.jpg",
+    "Offense": "THEFT/DISP MERCH/<$300/PRECONV"
+  },
+  {
+    "FileName": "R78705_1.jpg",
+    "Offense": "DRUG-INDUCED HOMICIDE"
+  },
+  {
+    "FileName": "R80335_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "R80361_1.jpg",
+    "Offense": "POSSESSION OF METH/5<15 GRAMS"
+  },
+  {
+    "FileName": "R81657_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "R82189_1.jpg",
+    "Offense": "FELON FAIL/RETURN FRM FURLOUGH"
+  },
+  {
+    "FileName": "R82810_1.jpg",
+    "Offense": "METH DELIVERY/100<400 GRAMS"
+  },
+  {
+    "FileName": "R83824_1.jpg",
+    "Offense": "IDENTITY THEFT/KNOWS ID STOLEN"
   },
   {
     "FileName": "R83868_1.jpg",
@@ -32,8 +108,36 @@
     "Offense": "METH DELIVERY<5 GRAMS"
   },
   {
+    "FileName": "R84531_1.jpg",
+    "Offense": "ATTEMPT MURDER/STRONG PROB KILL/INJURE"
+  },
+  {
     "FileName": "R84817_1.jpg",
     "Offense": "AGG DUI/DEATH OF ANOTHER"
+  },
+  {
+    "FileName": "R85387_1.jpg",
+    "Offense": "ROBBERY"
+  },
+  {
+    "FileName": "R85403_1.jpg",
+    "Offense": "AGG ID THEFT/<$300/DISABLED"
+  },
+  {
+    "FileName": "R85744_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "R85951_1.jpg",
+    "Offense": "RESIDENTIAL BURGLARY"
+  },
+  {
+    "FileName": "R86945_1.jpg",
+    "Offense": "METH DELIVERY/5<15 GRAMS"
+  },
+  {
+    "FileName": "R87194_1.jpg",
+    "Offense": "POSS METH MANUF MATERIAL"
   },
   {
     "FileName": "R87255_1.jpg",
@@ -44,60 +148,256 @@
     "Offense": "MURDER/OTHER FORCIBLE FELONY"
   },
   {
+    "FileName": "R88167_1.jpg",
+    "Offense": "RESIDENTIAL BURGLARY"
+  },
+  {
+    "FileName": "R88610_1.jpg",
+    "Offense": "AGG DUI/4"
+  },
+  {
+    "FileName": "R89080_1.jpg",
+    "Offense": "AGG DUI LIC SUSP OR REVOKED"
+  },
+  {
+    "FileName": "R89214_1.jpg",
+    "Offense": "AGGRAVATED DUI/3RD + DUI"
+  },
+  {
     "FileName": "R89400_1.jpg",
     "Offense": "THEFT STOLEN INTENT PERS <$300"
+  },
+  {
+    "FileName": "R89565_1.jpg",
+    "Offense": "AID/ABET/POSS/SELL STOLEN VEH"
+  },
+  {
+    "FileName": "R90458_1.jpg",
+    "Offense": "THEFT/DISP MERCH/<$300/PRECONV"
+  },
+  {
+    "FileName": "R90558_1.jpg",
+    "Offense": "ROBBERY"
+  },
+  {
+    "FileName": "R90612_1.jpg",
+    "Offense": "ARMED ROBBERY"
+  },
+  {
+    "FileName": "R90757_1.jpg",
+    "Offense": "METH DELIVERY/100<400 GRAMS"
   },
   {
     "FileName": "R90814_1.jpg",
     "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
+    "FileName": "R90895_1.jpg",
+    "Offense": "RET THEFT/DISP MERCH/>$300"
+  },
+  {
+    "FileName": "R91033_1.jpg",
+    "Offense": "FELON POSS/USE WEAPON/FIREARM"
+  },
+  {
+    "FileName": "R91155_1.jpg",
+    "Offense": "THEFT CON INTENT <$500 PRIOR"
+  },
+  {
+    "FileName": "R92053_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "R92069_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "R92240_1.jpg",
+    "Offense": "THEFT CONTROL INTENT $500<10K"
+  },
+  {
     "FileName": "R92367_1.jpg",
     "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "R92469_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "R92488_1.jpg",
+    "Offense": "ESCAPE/VIOLATE ELEC MONITORING"
+  },
+  {
+    "FileName": "R92732_1.jpg",
+    "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
   },
   {
     "FileName": "Y11615_1.jpg",
     "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
   },
   {
+    "FileName": "Y11744_1.jpg",
+    "Offense": "METH DELIVERY/15<100 GRAMS"
+  },
+  {
     "FileName": "Y13637_1.jpg",
     "Offense": "METH DELIVERY<5 GRAMS"
+  },
+  {
+    "FileName": "Y16194_1.jpg",
+    "Offense": "ARSON/REAL/PERSONAL PROP>$150"
+  },
+  {
+    "FileName": "Y17269_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y20527_1.jpg",
+    "Offense": "MANU/DEL 01-15 GR COCAINE/ANLG"
+  },
+  {
+    "FileName": "Y20667_1.jpg",
+    "Offense": "THEFT CONTROL INTENT $300<10K"
   },
   {
     "FileName": "Y22787_1.jpg",
     "Offense": "AGG ID THEFT/$10K-100K/60 YRS+"
   },
   {
+    "FileName": "Y23654_1.jpg",
+    "Offense": "RET THEFT/DISP MERCH/>$300"
+  },
+  {
+    "FileName": "Y28767_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y28812_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
     "FileName": "Y28956_1.jpg",
     "Offense": "RET THEFT/DISP MERCH/>$300"
+  },
+  {
+    "FileName": "Y32893_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y34340_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
     "FileName": "Y35106_1.jpg",
     "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
+    "FileName": "Y36452_1.jpg",
+    "Offense": "THEFT >$10K-$100K"
+  },
+  {
     "FileName": "Y37046_1.jpg",
     "Offense": "MFG/DEL 100<400 GR COCA/ANLG"
+  },
+  {
+    "FileName": "Y37193_1.jpg",
+    "Offense": "AGG DUI/DEATH OF ANOTHER"
+  },
+  {
+    "FileName": "Y37414_1.jpg",
+    "Offense": "METH DELIVERY/15<100 GRAMS"
   },
   {
     "FileName": "Y37742_1.jpg",
     "Offense": "AGG DUI/DEATH OF ANOTHER"
   },
   {
+    "FileName": "Y39473_1.jpg",
+    "Offense": "BURGLARY"
+  },
+  {
+    "FileName": "Y39733_1.jpg",
+    "Offense": "ARMED ROBBERY/NO FIREARM"
+  },
+  {
+    "FileName": "Y40824_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y41704_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y42657_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
     "FileName": "Y42691_1.jpg",
     "Offense": "RESIDENTIAL BURGLARY"
+  },
+  {
+    "FileName": "Y43353_1.jpg",
+    "Offense": "METH DELIVERY/5<15 GRAMS"
+  },
+  {
+    "FileName": "Y44262_1.jpg",
+    "Offense": "FORGERY/ISSUE/DELIVER DOCUMENT"
+  },
+  {
+    "FileName": "Y44960_1.jpg",
+    "Offense": "METH DELIVERY/5<15 GRAMS"
+  },
+  {
+    "FileName": "Y45275_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y47688_1.jpg",
+    "Offense": "POSSESSION OF METH/900+ GRAMS"
+  },
+  {
+    "FileName": "Y47761_1.jpg",
+    "Offense": "METH DELIVERY/5<15 GRAMS"
+  },
+  {
+    "FileName": "Y47764_1.jpg",
+    "Offense": "METH DELIVERY/5<15 GRAMS"
   },
   {
     "FileName": "Y48208_1.jpg",
     "Offense": "MFG/DEL 400<900 GR HERO/ANLG"
   },
   {
+    "FileName": "Y48799_1.jpg",
+    "Offense": "METH DELIVERY<5 GRAMS"
+  },
+  {
     "FileName": "Y49142_1.jpg",
     "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
+    "FileName": "Y49575_1.jpg",
+    "Offense": "FAILURE REPORT ACCIDENT/DEATH"
+  },
+  {
     "FileName": "Y49894_1.jpg",
     "Offense": "POSSESSION OF METH/15<100GRAMS"
+  },
+  {
+    "FileName": "Y49923_1.jpg",
+    "Offense": "FELON POSS/USE FIREARM PRIOR"
+  },
+  {
+    "FileName": "Y50555_1.jpg",
+    "Offense": "RET THEFT/DISP MERCH/>$300"
+  },
+  {
+    "FileName": "Y50644_1.jpg",
+    "Offense": "AGG BATTERY/DISCHARGE FIREARM"
+  },
+  {
+    "FileName": "Y51155_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
     "FileName": "Y51627_1.jpg",
@@ -108,12 +408,28 @@
     "Offense": "INVOLUNTARY MANSLAUGHTER"
   },
   {
+    "FileName": "Y54068_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y55027_1.jpg",
+    "Offense": "ARMED ROBBERY/NO FIREARM"
+  },
+  {
     "FileName": "Y55776_1.jpg",
     "Offense": "AB/NEGLECT ELD/DEATH/CAREGIVER"
   },
   {
+    "FileName": "Y56232_1.jpg",
+    "Offense": "METH DELIVERY<5 GRAMS"
+  },
+  {
     "FileName": "Y56396_1.jpg",
     "Offense": "THEFT CON INTENT <$500 PRIOR"
+  },
+  {
+    "FileName": "Y56455_1.jpg",
+    "Offense": "RET THEFT/DISP MERCH/>$300"
   },
   {
     "FileName": "Y56871_1.jpg",
@@ -124,8 +440,24 @@
     "Offense": "METH DELIVERY/5<15 GRAMS"
   },
   {
+    "FileName": "Y57546_1.jpg",
+    "Offense": "AGG DUI/ACCIDENT/DEATH"
+  },
+  {
     "FileName": "Y57934_1.jpg",
     "Offense": "AGG DUI/DEATH OF ANOTHER"
+  },
+  {
+    "FileName": "Y58729_1.jpg",
+    "Offense": "THEFT/DISP MERCH/<$300/PRECONV"
+  },
+  {
+    "FileName": "Y58896_1.jpg",
+    "Offense": "METH DELIVERY/15<100 GRAMS"
+  },
+  {
+    "FileName": "Y58897_1.jpg",
+    "Offense": "DRUG-INDUCED HOMICIDE"
   },
   {
     "FileName": "Y58943_1.jpg",
@@ -136,12 +468,36 @@
     "Offense": "METH DELIVERY/5<15 GRAMS"
   },
   {
+    "FileName": "Y59646_1.jpg",
+    "Offense": "POSSESSION OF METH/900+ GRAMS"
+  },
+  {
     "FileName": "Y59915_1.jpg",
     "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
   },
   {
+    "FileName": "Y60135_1.jpg",
+    "Offense": "AGG VEH HIJACKING/HANDICAPPED"
+  },
+  {
+    "FileName": "Y60278_1.jpg",
+    "Offense": "AGG ID THEFT/$300-10K/60 YRS +"
+  },
+  {
+    "FileName": "Y60455_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y60480_1.jpg",
+    "Offense": "AGG DUI/ACCIDENT/DEATH"
+  },
+  {
     "FileName": "Y60487_1.jpg",
     "Offense": "AGG ID THEFT/$10K-100K/60 YRS+"
+  },
+  {
+    "FileName": "Y61424_1.jpg",
+    "Offense": "AGG DUI/5"
   },
   {
     "FileName": "Y61514_1.jpg",
@@ -152,24 +508,152 @@
     "Offense": "AGG BATTERY/DISCHARGE FIREARM"
   },
   {
+    "FileName": "Y62021_1.jpg",
+    "Offense": "2ND DEGREE MURDER/PROVOCATION"
+  },
+  {
+    "FileName": "Y62532_1.jpg",
+    "Offense": "MANU/DEL 50-200 GR SCHED I&II"
+  },
+  {
     "FileName": "Y62645_1.jpg",
     "Offense": "RESIDENTIAL BURGLARY"
+  },
+  {
+    "FileName": "Y63042_1.jpg",
+    "Offense": "BURGLARY"
+  },
+  {
+    "FileName": "Y63738_1.jpg",
+    "Offense": "BURGLARY"
+  },
+  {
+    "FileName": "Y63985_1.jpg",
+    "Offense": "POSSESSION OF METH/5<15 GRAMS"
+  },
+  {
+    "FileName": "Y64556_1.jpg",
+    "Offense": "FELON FAIL/RETURN FRM FURLOUGH"
+  },
+  {
+    "FileName": "Y64670_1.jpg",
+    "Offense": "AGG DUI/ACCIDENT/BODILY HARM"
+  },
+  {
+    "FileName": "Y64679_1.jpg",
+    "Offense": "AGGRAVATED DOMESTIC BATTERY"
+  },
+  {
+    "FileName": "Y64683_1.jpg",
+    "Offense": "2ND DEGREE MURDER/UNREASON"
+  },
+  {
+    "FileName": "Y64686_1.jpg",
+    "Offense": "BURGLARY"
   },
   {
     "FileName": "Y64805_1.jpg",
     "Offense": "POSSESSION OF METH/15<100GRAMS"
   },
   {
+    "FileName": "Y64833_1.jpg",
+    "Offense": "METH DELIVERY/5<15 GRAMS"
+  },
+  {
+    "FileName": "Y64937_1.jpg",
+    "Offense": "AGG DUI/ACCIDENT/BODILY HARM"
+  },
+  {
+    "FileName": "Y64938_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
     "FileName": "Y65006_1.jpg",
     "Offense": "FAIL REPORT ACCIDENT/DEATH/INJ"
+  },
+  {
+    "FileName": "Y65183_1.jpg",
+    "Offense": "METH CONSP CONT SUBS >100 GR"
   },
   {
     "FileName": "Y65285_1.jpg",
     "Offense": "BRING/POSS CONTRAB IN PENAL INST"
   },
   {
+    "FileName": "Y65299_1.jpg",
+    "Offense": "AGG UUW/VEH/FIR LOADED/NO FOID"
+  },
+  {
+    "FileName": "Y65721_1.jpg",
+    "Offense": "THEFT CON INTENT <$500 PRIOR"
+  },
+  {
+    "FileName": "Y65822_1.jpg",
+    "Offense": "FELON FAIL/RETURN FRM FURLOUGH"
+  },
+  {
+    "FileName": "Y65835_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y65937_1.jpg",
+    "Offense": "CONTROLLED SUB TRAFFICKING"
+  },
+  {
+    "FileName": "Y66264_1.jpg",
+    "Offense": "MAN/DEL CANNABIS/2000<5000 GR"
+  },
+  {
+    "FileName": "Y66472_1.jpg",
+    "Offense": "POSSESSION OF METH/15<100GRAMS"
+  },
+  {
+    "FileName": "Y66474_1.jpg",
+    "Offense": "METH DELIVERY/5<15 GRAMS"
+  },
+  {
+    "FileName": "Y66495_1.jpg",
+    "Offense": "BURGLARY"
+  },
+  {
+    "FileName": "Y66511_1.jpg",
+    "Offense": "RET THEFT/DISP MERCH/>$300"
+  },
+  {
     "FileName": "Y66518_1.jpg",
     "Offense": "AMT NARC SCHED I/II/SCH/HS/PK"
+  },
+  {
+    "FileName": "Y66741_1.jpg",
+    "Offense": "BURGLARY"
+  },
+  {
+    "FileName": "Y66742_1.jpg",
+    "Offense": "RET THEFT/DISP MERCH/>$300"
+  },
+  {
+    "FileName": "Y66743_1.jpg",
+    "Offense": "METH DELIVERY/15<100 GRAMS"
+  },
+  {
+    "FileName": "Y66748_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y66915_1.jpg",
+    "Offense": "THEFT CON INTENT <$300 PRIOR"
+  },
+  {
+    "FileName": "Y66920_1.jpg",
+    "Offense": "BRING/POSS CONTRAB IN PENAL INST"
+  },
+  {
+    "FileName": "Y66926_1.jpg",
+    "Offense": "IDENTITY THEFT/<$300"
+  },
+  {
+    "FileName": "Y66935_1.jpg",
+    "Offense": "FORGERY/MAKE/ALTER DOCUMENT"
   },
   {
     "FileName": "Y66940_1.jpg",
@@ -180,15 +664,43 @@
     "Offense": "AGG DUI/3"
   },
   {
+    "FileName": "Y67074_1.jpg",
+    "Offense": "POSSESSION OF METH/5<15 GRAMS"
+  },
+  {
+    "FileName": "Y67273_1.jpg",
+    "Offense": "OTHER AMT AMPHETAMINE/ANALOG"
+  },
+  {
     "FileName": "Y67277_1.jpg",
     "Offense": "MANU/DEL 01-15 GR COCAINE/ANLG"
+  },
+  {
+    "FileName": "Y67281_1.jpg",
+    "Offense": "BURGLARY"
+  },
+  {
+    "FileName": "Y67288_1.jpg",
+    "Offense": "AGG BATTERY/USE DEADLY WEAPON"
+  },
+  {
+    "FileName": "Y67291_1.jpg",
+    "Offense": "THEFT CONTROL INTENT $300<10K"
   },
   {
     "FileName": "Y67374_1.jpg",
     "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
+    "FileName": "Y67382_1.jpg",
+    "Offense": "THEFT/$500-$10K/SCHOOL/WORSHIP"
+  },
+  {
     "FileName": "Y67392_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y67397_1.jpg",
     "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
@@ -196,7 +708,19 @@
     "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
+    "FileName": "Y67519_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y67584_1.jpg",
+    "Offense": "METH DELIVERY/5<15 GRAMS"
+  },
+  {
     "FileName": "Y67591_1.jpg",
+    "Offense": "METH DELIVERY<5 GRAMS"
+  },
+  {
+    "FileName": "Y67595_1.jpg",
     "Offense": "METH DELIVERY<5 GRAMS"
   },
   {
@@ -216,7 +740,27 @@
     "Offense": "BURGLARY"
   },
   {
+    "FileName": "Y67945_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y67946_1.jpg",
+    "Offense": "DEFRD INST/<500/PREV CONVIC"
+  },
+  {
+    "FileName": "Y67952_1.jpg",
+    "Offense": "CRIM TRES TO RES/PERS PRESENT"
+  },
+  {
+    "FileName": "Y67957_1.jpg",
+    "Offense": "POSSESS 15<100 GRAMS COCAINE"
+  },
+  {
     "FileName": "Y68050_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y68053_1.jpg",
     "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
@@ -224,20 +768,48 @@
     "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
+    "FileName": "Y68202_1.jpg",
+    "Offense": "METH DELIVERY<5 GRAMS"
+  },
+  {
     "FileName": "Y68293_1.jpg",
     "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y68304_1.jpg",
+    "Offense": "FALSE REPORT OF OFFENSE"
   },
   {
     "FileName": "Y68305_1.jpg",
     "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
+    "FileName": "Y68376_1.jpg",
+    "Offense": "BURGLARY"
+  },
+  {
     "FileName": "Y68377_1.jpg",
     "Offense": "FORGERY/ISSUE/DELIVER DOCUMENT"
   },
   {
+    "FileName": "Y68416_1.jpg",
+    "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
+  },
+  {
     "FileName": "Y68417_1.jpg",
     "Offense": "IDENTITY THEFT/KNOWS ID STOLEN"
+  },
+  {
+    "FileName": "Y68510_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y68542_1.jpg",
+    "Offense": "POSSESSION OF METH/15<100GRAMS"
+  },
+  {
+    "FileName": "Y68547_1.jpg",
+    "Offense": "POSS STOLEN TITLE/CERTIF/PLATE"
   },
   {
     "FileName": "Y68590_1.jpg",
@@ -248,12 +820,92 @@
     "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
+    "FileName": "Y68721_1.jpg",
+    "Offense": "METH DELIVERY<5 GRAMS"
+  },
+  {
+    "FileName": "Y68776_1.jpg",
+    "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
+  },
+  {
+    "FileName": "Y68777_1.jpg",
+    "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
+  },
+  {
+    "FileName": "Y68779_1.jpg",
+    "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
+  },
+  {
+    "FileName": "Y68786_1.jpg",
+    "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
+  },
+  {
+    "FileName": "Y68787_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y68788_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y68889_1.jpg",
+    "Offense": "ROBBERY"
+  },
+  {
+    "FileName": "Y68900_1.jpg",
+    "Offense": "RECEIVE/POSS/SELL STOLEN VEH"
+  },
+  {
+    "FileName": "Y68904_1.jpg",
+    "Offense": "POSSESSION OF METH/5<15 GRAMS"
+  },
+  {
     "FileName": "Y68905_1.jpg",
     "Offense": "METH DELIVERY<5 GRAMS"
   },
   {
+    "FileName": "Y68906_1.jpg",
+    "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
+  },
+  {
+    "FileName": "Y69022_1.jpg",
+    "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
+  },
+  {
     "FileName": "Y69027_1.jpg",
     "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
+  },
+  {
+    "FileName": "Y69028_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y69038_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y69040_1.jpg",
+    "Offense": "POSS HYPO/SYRINGE/NEEDLES/2ND+"
+  },
+  {
+    "FileName": "Y69144_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y69145_1.jpg",
+    "Offense": "BURGLARY"
+  },
+  {
+    "FileName": "Y69149_1.jpg",
+    "Offense": "OTHER AMT NARCOTIC SCHED I&II"
+  },
+  {
+    "FileName": "Y69150_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y69248_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
     "FileName": "Y69261_1.jpg",
@@ -268,6 +920,10 @@
     "Offense": "METH DELIVERY/15<100 GRAMS"
   },
   {
+    "FileName": "Y69332_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
     "FileName": "Y69343_1.jpg",
     "Offense": "POSSESS 15+ GRAMS HEROIN"
   },
@@ -280,6 +936,10 @@
     "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
+    "FileName": "Y69687_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
     "FileName": "Y69688_1.jpg",
     "Offense": "THEFT/CONTROL INTENT>$500K-1M"
   },
@@ -288,11 +948,47 @@
     "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
+    "FileName": "Y69697_1.jpg",
+    "Offense": "POSSESSION OF METH/15<100GRAMS"
+  },
+  {
     "FileName": "Y69715_1.jpg",
     "Offense": "RET THEFT/DISP MERCH/>$300"
   },
   {
+    "FileName": "Y69827_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y69829_1.jpg",
+    "Offense": "POSSESS 15+ GRAMS HEROIN"
+  },
+  {
+    "FileName": "Y69831_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y69869_1.jpg",
+    "Offense": "INVOL MANSLAUGHTER/FAMILY MBR"
+  },
+  {
+    "FileName": "Y69898_1.jpg",
+    "Offense": "BURGLARY"
+  },
+  {
+    "FileName": "Y69899_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y69910_1.jpg",
+    "Offense": "METH DELIVERY/5<15 GRAMS"
+  },
+  {
     "FileName": "Y70017_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y70025_1.jpg",
     "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
@@ -304,6 +1000,18 @@
     "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
+    "FileName": "B22899_1.jpg",
+    "Offense": "AGG CRIM SEX ASSAULT/FELONY"
+  },
+  {
+    "FileName": "B48797_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "B49419_1.jpg",
+    "Offense": "FIN EXPLOIT ELDERLY/70+/$15K+"
+  },
+  {
     "FileName": "B75025_1.jpg",
     "Offense": "BURGLARY"
   },
@@ -312,7 +1020,35 @@
     "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
+    "FileName": "K00995_1.jpg",
+    "Offense": "ARMED ROBBERY"
+  },
+  {
+    "FileName": "K85304_1.jpg",
+    "Offense": "IDENTITY THEFT/$2K-$10K"
+  },
+  {
+    "FileName": "K85703_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
     "FileName": "K85831_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "K86667_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "K87069_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "K87909_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "K93200_1.jpg",
     "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
@@ -324,12 +1060,24 @@
     "Offense": "HOME INVASION/CAUSE INJURY"
   },
   {
+    "FileName": "K93533_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
     "FileName": "K93737_1.jpg",
     "Offense": "MURDER/STRONG PROB KILL/INJURE"
   },
   {
     "FileName": "K94045_1.jpg",
     "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "K94277_1.jpg",
+    "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
+  },
+  {
+    "FileName": "K94412_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
   },
   {
     "FileName": "K94775_1.jpg",
@@ -344,6 +1092,10 @@
     "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
+    "FileName": "R35156_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
     "FileName": "R35387_1.jpg",
     "Offense": "FAILURE REPORT ACCIDENT/DEATH"
   },
@@ -352,11 +1104,47 @@
     "Offense": "ATTMPT FOIL/DEFEAT SCREEN TEST"
   },
   {
+    "FileName": "R35629_1.jpg",
+    "Offense": "MURDER/OTHER FORCIBLE FELONY"
+  },
+  {
     "FileName": "R35726_1.jpg",
     "Offense": "SOLICITATION/MURDER/FOR HIRE"
   },
   {
+    "FileName": "R35801_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R35905_1.jpg",
+    "Offense": "HOME INVASION/ARMED/FORCE"
+  },
+  {
+    "FileName": "R35907_1.jpg",
+    "Offense": "CRIM DMG/GOVT PROP/>$500-$10K"
+  },
+  {
     "FileName": "R36259_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R36276_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R36315_1.jpg",
+    "Offense": "CONSP MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R36526_1.jpg",
+    "Offense": "DOMESTIC BTRY/PHY CONTACT/2ND+"
+  },
+  {
+    "FileName": "R36751_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
+  },
+  {
+    "FileName": "R36798_1.jpg",
     "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
@@ -368,36 +1156,140 @@
     "Offense": "FAIL TO RPT WKLY/NO ADDR/2ND+"
   },
   {
+    "FileName": "R37245_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "R37267_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
     "FileName": "R37491_1.jpg",
     "Offense": "BURGLARY"
+  },
+  {
+    "FileName": "R37536_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R37634_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R37672_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
+  },
+  {
+    "FileName": "R37685_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R37936_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R38164_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R38354_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
   },
   {
     "FileName": "R38410_1.jpg",
     "Offense": "METH DELIVERY/15<100 GRAMS"
   },
   {
+    "FileName": "R38613_1.jpg",
+    "Offense": "ARMED ROBBERY/NO FIREARM"
+  },
+  {
+    "FileName": "R38615_1.jpg",
+    "Offense": "AGG BATTERY/PUBLIC PLACE"
+  },
+  {
     "FileName": "R38723_1.jpg",
     "Offense": "POSSESSION OF METH/5<15 GRAMS"
+  },
+  {
+    "FileName": "R38932_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R39734_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R39829_1.jpg",
+    "Offense": "AGG DUI/ACCIDENT/DEATH"
+  },
+  {
+    "FileName": "R39969_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
     "FileName": "R75175_1.jpg",
     "Offense": "METH DELIVERY/15<100 GRAMS"
   },
   {
+    "FileName": "R75670_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
     "FileName": "R75681_1.jpg",
     "Offense": "MURDER/STRONG PROB KILL/INJURE"
+  },
+  {
+    "FileName": "R75712_1.jpg",
+    "Offense": "PREDATORY CRIMINAL SEXUAL ASLT"
+  },
+  {
+    "FileName": "R75856_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
+  },
+  {
+    "FileName": "R76046_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
+  },
+  {
+    "FileName": "R76262_1.jpg",
+    "Offense": "CONT SUBS ACT-MFG/DEL"
+  },
+  {
+    "FileName": "R76684_1.jpg",
+    "Offense": "MURDER/OTHER FORCIBLE FELONY"
   },
   {
     "FileName": "R76804_1.jpg",
     "Offense": "MURDER/OTHER FORCIBLE FELONY"
   },
   {
+    "FileName": "R76812_1.jpg",
+    "Offense": "ATTEMPT MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R76862_1.jpg",
+    "Offense": "RESIDENTIAL ARSON"
+  },
+  {
+    "FileName": "R77097_1.jpg",
+    "Offense": "METH DELIVERY/15<100 GRAMS"
+  },
+  {
     "FileName": "R77247_1.jpg",
     "Offense": "MURDER/OTHER FORCIBLE FELONY"
   },
   {
+    "FileName": "R77250_1.jpg",
+    "Offense": "SOLICITATION/MURDER"
+  },
+  {
     "FileName": "R77286_1.jpg",
     "Offense": "VIO ORDER/PRIOR VIO OF ORDER"
+  },
+  {
+    "FileName": "R77385_1.jpg",
+    "Offense": "CONCEAL HOMICIDAL DEATH"
   },
   {
     "FileName": "R77564_1.jpg",
@@ -420,8 +1312,60 @@
     "Offense": "MURDER/STRONG PROB KILL/INJURE"
   },
   {
+    "FileName": "R78604_1.jpg",
+    "Offense": "AGGRAVATED BATTERY/STRANGLE"
+  },
+  {
+    "FileName": "R78878_1.jpg",
+    "Offense": "RET THEFT/DISP MERCH/>$300"
+  },
+  {
+    "FileName": "R79101_1.jpg",
+    "Offense": "PREDATORY CRIMINAL SEXUAL ASLT"
+  },
+  {
+    "FileName": "R79125_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R79197_1.jpg",
+    "Offense": "AGG BATTERY/PUBLIC PLACE"
+  },
+  {
+    "FileName": "R79415_1.jpg",
+    "Offense": "MURDER/OTHER FORCIBLE FELONY"
+  },
+  {
+    "FileName": "R79433_1.jpg",
+    "Offense": "AGG VEH HIJACKING/PASS <16 YRS"
+  },
+  {
+    "FileName": "R79434_1.jpg",
+    "Offense": "BURGLARY"
+  },
+  {
     "FileName": "R79606_1.jpg",
     "Offense": "AGG BATTERY/USE DEADLY WEAPON"
+  },
+  {
+    "FileName": "R79889_1.jpg",
+    "Offense": "POSSESSION OF METH/5<15 GRAMS"
+  },
+  {
+    "FileName": "R80129_1.jpg",
+    "Offense": "METH DELIVERY/5<15 GRAMS"
+  },
+  {
+    "FileName": "R80259_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R80324_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
+  },
+  {
+    "FileName": "R80545_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
     "FileName": "R80633_1.jpg",
@@ -432,16 +1376,76 @@
     "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
+    "FileName": "R80757_1.jpg",
+    "Offense": "AGG UNLAWFUL USE OF WEAPON/VEH"
+  },
+  {
+    "FileName": "R80805_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R80987_1.jpg",
+    "Offense": "RET THEFT/DISP MERCH/>$300"
+  },
+  {
     "FileName": "R80991_1.jpg",
     "Offense": "MFG/DEL 15<100 GR COCA/ANALOG"
+  },
+  {
+    "FileName": "R81212_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
   },
   {
     "FileName": "R81664_1.jpg",
     "Offense": "AID/ABET/POSS/SELL STOLEN VEH"
   },
   {
+    "FileName": "R81721_1.jpg",
+    "Offense": "METH DELIVERY/15<100 GRAMS"
+  },
+  {
+    "FileName": "R81748_1.jpg",
+    "Offense": "PREDATORY CRIMINAL SEXUAL ASLT"
+  },
+  {
+    "FileName": "R82208_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R82253_1.jpg",
+    "Offense": "PREDATORY CRIMINAL SEXUAL ASLT"
+  },
+  {
+    "FileName": "R82287_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
+  },
+  {
+    "FileName": "R82664_1.jpg",
+    "Offense": "ATTEMPT MURDER/INTENT TO KILL/INJURE"
+  },
+  {
     "FileName": "R82740_1.jpg",
     "Offense": "MURDER/OTHER FORCIBLE FELONY"
+  },
+  {
+    "FileName": "R82817_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R82862_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R82885_1.jpg",
+    "Offense": "AGG ROBBERY/INDICATE ARM W/FIR"
+  },
+  {
+    "FileName": "R83202_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R83217_1.jpg",
+    "Offense": "RET THEFT/DISP MERCH/>$300"
   },
   {
     "FileName": "R83312_1.jpg",
@@ -452,8 +1456,28 @@
     "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
+    "FileName": "R83469_1.jpg",
+    "Offense": "PREDATORY CRIMINAL SEXUAL ASLT"
+  },
+  {
+    "FileName": "R83661_1.jpg",
+    "Offense": "DRIVING RVK/SUSP DUI/SSS 3RD"
+  },
+  {
+    "FileName": "R83768_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R83815_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
     "FileName": "R83939_1.jpg",
     "Offense": "METH DELIVERY/400<900 GRAMS"
+  },
+  {
+    "FileName": "R84425_1.jpg",
+    "Offense": "AGGRAVATED DUI/3RD + DUI"
   },
   {
     "FileName": "R84824_1.jpg",
@@ -468,8 +1492,40 @@
     "Offense": "AGG VEH HIJACKING/HANDICAPPED"
   },
   {
+    "FileName": "R85100_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R85102_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
+  },
+  {
+    "FileName": "R85343_1.jpg",
+    "Offense": "AID/ABET/POSS/SELL STOLEN VEH"
+  },
+  {
+    "FileName": "R85419_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R85426_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R85940_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R86073_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
     "FileName": "R86105_1.jpg",
     "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R86362_1.jpg",
+    "Offense": "INTENT/HOMICIDE/UNBORN CHILD"
   },
   {
     "FileName": "R86363_1.jpg",
@@ -484,12 +1540,40 @@
     "Offense": "HEINOUS BATTERY"
   },
   {
+    "FileName": "R86567_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R86685_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R86699_1.jpg",
+    "Offense": "MURDER/OTHER FORCIBLE FELONY"
+  },
+  {
+    "FileName": "R86711_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
     "FileName": "R86732_1.jpg",
     "Offense": "SOLICITATION/MURDER/FOR HIRE"
   },
   {
+    "FileName": "R86898_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
+  },
+  {
+    "FileName": "R87186_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
     "FileName": "R87385_1.jpg",
     "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R87388_1.jpg",
+    "Offense": "METH DELIVERY/15<100 GRAMS"
   },
   {
     "FileName": "R87477_1.jpg",
@@ -500,11 +1584,51 @@
     "Offense": "AGG BATTERY/PEACE OFFICER"
   },
   {
+    "FileName": "R87637_1.jpg",
+    "Offense": "POSSESSION OF METH/5<15 GRAMS"
+  },
+  {
+    "FileName": "R87672_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R87791_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R87882_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
     "FileName": "R88003_1.jpg",
     "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
     "FileName": "R88005_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
+  },
+  {
+    "FileName": "R88162_1.jpg",
+    "Offense": "BURGLARY"
+  },
+  {
+    "FileName": "R88233_1.jpg",
+    "Offense": "AGG BATTERY/PEACE OFFICER"
+  },
+  {
+    "FileName": "R88497_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R88653_1.jpg",
+    "Offense": "DOM BTRY/BOD HARM/3 PRECONV"
+  },
+  {
+    "FileName": "R88761_1.jpg",
+    "Offense": "AGG BTRY/CHILD <13/PERM DISABL"
+  },
+  {
+    "FileName": "R88943_1.jpg",
     "Offense": "MURDER/STRONG PROB KILL/INJURE"
   },
   {
@@ -516,12 +1640,36 @@
     "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
+    "FileName": "R89076_1.jpg",
+    "Offense": "AGGRAVATED KIDNAPING/RANSOM"
+  },
+  {
+    "FileName": "R89230_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
     "FileName": "R89330_1.jpg",
     "Offense": "PREDATORY CRIMINAL SEXUAL ASLT"
   },
   {
+    "FileName": "R89413_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
+  },
+  {
     "FileName": "R89439_1.jpg",
     "Offense": "AGGRAVATED DOMESTIC BATTERY"
+  },
+  {
+    "FileName": "R89460_1.jpg",
+    "Offense": "AGG BATTERY/PUBLIC PLACE"
+  },
+  {
+    "FileName": "R89536_1.jpg",
+    "Offense": "MURDER/OTHER FORCIBLE FELONY"
+  },
+  {
+    "FileName": "R89561_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
     "FileName": "R89721_1.jpg",
@@ -532,16 +1680,56 @@
     "Offense": "PRED CRIM SEX ASLT/VICTIM <13"
   },
   {
+    "FileName": "R89911_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
     "FileName": "R89957_1.jpg",
     "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
+  },
+  {
+    "FileName": "R90066_1.jpg",
+    "Offense": "FAIL TO REPORT ANNUALLY/2+"
+  },
+  {
+    "FileName": "R90131_1.jpg",
+    "Offense": "FELON POSS/USE FIREARM PRIOR"
   },
   {
     "FileName": "R90146_1.jpg",
     "Offense": "MURDER/STRONG PROB KILL/INJURE"
   },
   {
+    "FileName": "R90165_1.jpg",
+    "Offense": "MURDER/OTHER FORCIBLE FELONY"
+  },
+  {
     "FileName": "R90220_1.jpg",
     "Offense": "ATTEMPT MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R90476_1.jpg",
+    "Offense": "DOMESTIC BTRY/BODILY HARM PRI"
+  },
+  {
+    "FileName": "R90542_1.jpg",
+    "Offense": "FORGERY/MAKE/ALTER DOCUMENT"
+  },
+  {
+    "FileName": "R90576_1.jpg",
+    "Offense": "AGG BTRY/CHILD <13/PERM DISABL"
+  },
+  {
+    "FileName": "R90719_1.jpg",
+    "Offense": "SOLICITATION/MURDER/FOR HIRE"
+  },
+  {
+    "FileName": "R90732_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
+  },
+  {
+    "FileName": "R90738_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
     "FileName": "R90970_1.jpg",
@@ -552,20 +1740,84 @@
     "Offense": "RESIDENTIAL BURGLARY"
   },
   {
+    "FileName": "R91355_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
     "FileName": "R91424_1.jpg",
     "Offense": "ATTEMPT MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R91435_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
     "FileName": "R91529_1.jpg",
     "Offense": "AGG DUI/NO VALID DL"
   },
   {
+    "FileName": "R91596_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R91613_1.jpg",
+    "Offense": "METH DELIVERY/15<100 GRAMS"
+  },
+  {
+    "FileName": "R91656_1.jpg",
+    "Offense": "PRED CRIM SEX ASLT/VICTIM <13"
+  },
+  {
     "FileName": "R91666_1.jpg",
     "Offense": "FELON POSS/USE FIREARM PRIOR"
   },
   {
+    "FileName": "R91912_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "R91930_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
     "FileName": "R91991_1.jpg",
     "Offense": "ARSON"
+  },
+  {
+    "FileName": "R92283_1.jpg",
+    "Offense": "AGG BATTERY/NURSE"
+  },
+  {
+    "FileName": "R92284_1.jpg",
+    "Offense": "FAIL REG 5 DAYS NEW RESID/SCH"
+  },
+  {
+    "FileName": "R92298_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
+  },
+  {
+    "FileName": "R92403_1.jpg",
+    "Offense": "AGG BATTERY/PEACE OFFICER"
+  },
+  {
+    "FileName": "R92418_1.jpg",
+    "Offense": "CONCEAL HOMICIDAL DEATH"
+  },
+  {
+    "FileName": "R92429_1.jpg",
+    "Offense": "PRED CRIM SEX ASLT/VICTIM <13"
+  },
+  {
+    "FileName": "R92457_1.jpg",
+    "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
+  },
+  {
+    "FileName": "R92681_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "R92736_1.jpg",
+    "Offense": "CRIM SEX ASLT/FAMILY MEMBER<18"
   },
   {
     "FileName": "R92741_1.jpg",
@@ -576,6 +1828,14 @@
     "Offense": "MURDER/STRONG PROB KILL/INJURE"
   },
   {
+    "FileName": "Y11767_1.jpg",
+    "Offense": "METH DELIVERY<5 GRAMS"
+  },
+  {
+    "FileName": "Y11822_1.jpg",
+    "Offense": "AGG BATTERY/PEACE OFFICER"
+  },
+  {
     "FileName": "Y12536_1.jpg",
     "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
@@ -584,16 +1844,68 @@
     "Offense": "AGG BATTERY/NURSE"
   },
   {
+    "FileName": "Y13304_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "Y13363_1.jpg",
+    "Offense": "METH DELIVERY<5 GRAMS"
+  },
+  {
     "FileName": "Y13981_1.jpg",
     "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y14605_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y14637_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
   },
   {
     "FileName": "Y15555_1.jpg",
     "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
+    "FileName": "Y16128_1.jpg",
+    "Offense": "AGG DUI/DEATH OF ANOTHER"
+  },
+  {
+    "FileName": "Y16669_1.jpg",
+    "Offense": "CRIM SEX ASLT/SUPER VIC 13-17"
+  },
+  {
+    "FileName": "Y16900_1.jpg",
+    "Offense": "AGG DOMESTIC BATTERY/STRANGLE"
+  },
+  {
     "FileName": "Y17389_1.jpg",
     "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "Y17456_1.jpg",
+    "Offense": "AGG BATTERY OF A CHILD"
+  },
+  {
+    "FileName": "Y17684_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "Y18224_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "Y18426_1.jpg",
+    "Offense": "METH DELIVERY/15<100 GRAMS"
+  },
+  {
+    "FileName": "Y18639_1.jpg",
+    "Offense": "UNLAWFUL POSS CR/DEBIT CARD"
+  },
+  {
+    "FileName": "Y19112_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
   },
   {
     "FileName": "Y20729_1.jpg",
@@ -608,8 +1920,28 @@
     "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
+    "FileName": "Y21651_1.jpg",
+    "Offense": "CRIM SEX ASLT/FAMILY MEMBER<18"
+  },
+  {
+    "FileName": "Y21793_1.jpg",
+    "Offense": "ARMED ROBBERY/ARMED W/FIREARM"
+  },
+  {
     "FileName": "Y22745_1.jpg",
     "Offense": "POSSESS 15<100 GRAMS COCAINE"
+  },
+  {
+    "FileName": "Y24266_1.jpg",
+    "Offense": "RESIDENTIAL BURGLARY"
+  },
+  {
+    "FileName": "Y24747_1.jpg",
+    "Offense": "HOME INVASION/DANGEROUS WEAPON"
+  },
+  {
+    "FileName": "Y24748_1.jpg",
+    "Offense": "HOME INVASION/DANGEROUS WEAPON"
   },
   {
     "FileName": "Y24769_1.jpg",
@@ -620,8 +1952,56 @@
     "Offense": "ARMED ROBBERY/NO FIREARM"
   },
   {
+    "FileName": "Y26773_1.jpg",
+    "Offense": "CRIM SEX ASLT/SUPER VIC 13-17"
+  },
+  {
+    "FileName": "Y26841_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "Y27201_1.jpg",
+    "Offense": "METH DELIVERY/15<100 GRAMS"
+  },
+  {
+    "FileName": "Y27255_1.jpg",
+    "Offense": "ARMED ROBBERY/DISCH FIREARM"
+  },
+  {
     "FileName": "Y27302_1.jpg",
     "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "Y27542_1.jpg",
+    "Offense": "AGG BTRY/CHILD <13/PERM DISABL"
+  },
+  {
+    "FileName": "Y27543_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "Y28409_1.jpg",
+    "Offense": "MANU/DEL 01-15 GR COCAINE/ANLG"
+  },
+  {
+    "FileName": "Y28414_1.jpg",
+    "Offense": "AGG BATTERY OF A CHILD"
+  },
+  {
+    "FileName": "Y28416_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "Y28700_1.jpg",
+    "Offense": "AGG BTRY/CHILD <13/PERM DISABL"
+  },
+  {
+    "FileName": "Y29020_1.jpg",
+    "Offense": "CRIMINAL SEX ASSAULT/CONSENT"
+  },
+  {
+    "FileName": "Y29177_1.jpg",
+    "Offense": "RECEIVE/POSS/SELL STOLEN VEH"
   },
   {
     "FileName": "Y29243_1.jpg",
@@ -632,8 +2012,24 @@
     "Offense": "RESIDENTIAL BURGLARY"
   },
   {
+    "FileName": "Y29504_1.jpg",
+    "Offense": "AGG BTRY/CHILD <13/PERM DISABL"
+  },
+  {
     "FileName": "Y29676_1.jpg",
     "Offense": "MURDER/STRONG PROB KILL/INJURE"
+  },
+  {
+    "FileName": "Y29754_1.jpg",
+    "Offense": "DRUG-INDUCED HOMICIDE"
+  },
+  {
+    "FileName": "Y29896_1.jpg",
+    "Offense": "METH DELIVERY/15<100 GRAMS"
+  },
+  {
+    "FileName": "Y30029_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
     "FileName": "Y30328_1.jpg",
@@ -648,6 +2044,18 @@
     "Offense": "DOMESTIC BTRY/BODILY HARM PRI"
   },
   {
+    "FileName": "Y31406_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
+  },
+  {
+    "FileName": "Y31638_1.jpg",
+    "Offense": "HOME INVASION/FIREARM"
+  },
+  {
+    "FileName": "Y31777_1.jpg",
+    "Offense": "FORGERY/MAKE/ALTER DOCUMENT"
+  },
+  {
     "FileName": "Y31827_1.jpg",
     "Offense": "AGG BATTERY OF A CHILD"
   },
@@ -656,12 +2064,36 @@
     "Offense": "AID/ABET/POSS/SELL STOLEN VEH"
   },
   {
+    "FileName": "Y33994_1.jpg",
+    "Offense": "AGG BATTERY/PEACE OFFICER"
+  },
+  {
+    "FileName": "Y34216_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
+  },
+  {
     "FileName": "Y34385_1.jpg",
     "Offense": "METH DELIVERY/5<15 GRAMS"
   },
   {
+    "FileName": "Y34708_1.jpg",
+    "Offense": "AGG BTRY/CHILD <13/PERM DISABL"
+  },
+  {
     "FileName": "Y35212_1.jpg",
     "Offense": "AGG BTRY/CHILD <13/PERM DISABL"
+  },
+  {
+    "FileName": "Y35693_1.jpg",
+    "Offense": "AGG ARSON/INJURE FIRE/POLICE"
+  },
+  {
+    "FileName": "Y36024_1.jpg",
+    "Offense": "HOME INVASION/DANGEROUS WEAPON"
+  },
+  {
+    "FileName": "Y36513_1.jpg",
+    "Offense": "CRIM SEX ASLT/SUPER VIC 13-17"
   },
   {
     "FileName": "Y36668_1.jpg",
@@ -672,16 +2104,56 @@
     "Offense": "BURGLARY"
   },
   {
+    "FileName": "Y37179_1.jpg",
+    "Offense": "AGG DUI/4"
+  },
+  {
+    "FileName": "Y37461_1.jpg",
+    "Offense": "METH DELIVERY/100<400 GRAMS"
+  },
+  {
+    "FileName": "Y37500_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "Y37534_1.jpg",
+    "Offense": "SOLICITATION/MURDER/FOR HIRE"
+  },
+  {
     "FileName": "Y37721_1.jpg",
     "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "Y38061_1.jpg",
+    "Offense": "AGG BATTERY/PUBLIC PLACE"
+  },
+  {
+    "FileName": "Y38499_1.jpg",
+    "Offense": "ATTEMPT MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "Y38923_1.jpg",
+    "Offense": "IDENTITY THEFT/$2K-$10K"
   },
   {
     "FileName": "Y39220_1.jpg",
     "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
+    "FileName": "Y39239_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
     "FileName": "Y39388_1.jpg",
     "Offense": "PRED CRIM SEX ASLT/VICTIM <13"
+  },
+  {
+    "FileName": "Y39572_1.jpg",
+    "Offense": "DRUG-INDUCED HOMICIDE"
+  },
+  {
+    "FileName": "Y40331_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
     "FileName": "Y40595_1.jpg",
@@ -696,8 +2168,20 @@
     "Offense": "AGG BATTERY/PEACE OFFICER"
   },
   {
+    "FileName": "Y41484_1.jpg",
+    "Offense": "FELON POSS/USE WEAPON/FIREARM"
+  },
+  {
     "FileName": "Y41530_1.jpg",
     "Offense": "2ND DEGREE MURDER/PROVOCATION"
+  },
+  {
+    "FileName": "Y41922_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "Y42081_1.jpg",
+    "Offense": "PRED CRIM SEX ASLT/VICTIM <13"
   },
   {
     "FileName": "Y42690_1.jpg",
@@ -708,28 +2192,120 @@
     "Offense": "RESIDENTIAL ARSON"
   },
   {
+    "FileName": "Y42886_1.jpg",
+    "Offense": "METH DELIVERY/100<400 GRAMS"
+  },
+  {
+    "FileName": "Y43896_1.jpg",
+    "Offense": "DRUG-INDUCED HOMICIDE"
+  },
+  {
     "FileName": "Y43982_1.jpg",
     "Offense": "MURDER/STRONG PROB KILL/INJURE"
+  },
+  {
+    "FileName": "Y43989_1.jpg",
+    "Offense": "AGG BATTERY/PEACE OFFICER"
+  },
+  {
+    "FileName": "Y44362_1.jpg",
+    "Offense": "HOME INVASION/FIREARM"
   },
   {
     "FileName": "Y44477_1.jpg",
     "Offense": "BURGLARY"
   },
   {
+    "FileName": "Y44499_1.jpg",
+    "Offense": "CRIM SEX ASLT/FAMILY MEMBER<18"
+  },
+  {
+    "FileName": "Y44890_1.jpg",
+    "Offense": "ARMED VIO/CATEGORY I WEAPON"
+  },
+  {
+    "FileName": "Y45157_1.jpg",
+    "Offense": "ESCAPE/VIOLATE ELEC MONITORING"
+  },
+  {
+    "FileName": "Y45401_1.jpg",
+    "Offense": "DOMESTIC BTRY/BODILY HARM PRI"
+  },
+  {
+    "FileName": "Y45478_1.jpg",
+    "Offense": "AGG BTRY/CHILD <13/PERM DISABL"
+  },
+  {
     "FileName": "Y45492_1.jpg",
     "Offense": "POSS 200+ GR OTHER SCHED I&II"
+  },
+  {
+    "FileName": "Y45869_1.jpg",
+    "Offense": "AGG DISCH FIR/PC OFF/FIREMAN"
+  },
+  {
+    "FileName": "Y45897_1.jpg",
+    "Offense": "GIVE FALSE BOMB/GAS ALARM"
+  },
+  {
+    "FileName": "Y45909_1.jpg",
+    "Offense": "AGG DUI/DEATH OF ANOTHER"
+  },
+  {
+    "FileName": "Y45967_1.jpg",
+    "Offense": "BRING/POSS CONTRAB IN PENAL INST"
+  },
+  {
+    "FileName": "Y46407_1.jpg",
+    "Offense": "AGGRAVATED DUI/3RD+ DUI"
+  },
+  {
+    "FileName": "Y46676_1.jpg",
+    "Offense": "AGG BATTERY/PEACE OFFICER"
+  },
+  {
+    "FileName": "Y47728_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "Y48119_1.jpg",
+    "Offense": "RESIDENTIAL BURGLARY"
+  },
+  {
+    "FileName": "Y48259_1.jpg",
+    "Offense": "DRUG-INDUCED HOMICIDE"
   },
   {
     "FileName": "Y48446_1.jpg",
     "Offense": "METH DELIVERY<5 GRAMS"
   },
   {
+    "FileName": "Y48605_1.jpg",
+    "Offense": "RECEIVE/POSS/SELL STOLEN VEH"
+  },
+  {
     "FileName": "Y48664_1.jpg",
     "Offense": "2ND DEGREE MURDER/UNREASON"
   },
   {
+    "FileName": "Y48677_1.jpg",
+    "Offense": "2ND DEGREE MURDER/UNREASON"
+  },
+  {
+    "FileName": "Y48692_1.jpg",
+    "Offense": "MURDER/OTHER FORCIBLE FELONY"
+  },
+  {
+    "FileName": "Y48738_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
     "FileName": "Y49023_1.jpg",
     "Offense": "METH DELIVERY/15<100 GRAMS"
+  },
+  {
+    "FileName": "Y49025_1.jpg",
+    "Offense": "MURDER/OTHER FORCIBLE FELONY"
   },
   {
     "FileName": "Y50768_1.jpg",
@@ -740,12 +2316,32 @@
     "Offense": "ARMED ROBBERY/NO FIREARM"
   },
   {
+    "FileName": "Y50910_1.jpg",
+    "Offense": "AGG DISCHARGE FIREARM/OCC VEH"
+  },
+  {
+    "FileName": "Y50935_1.jpg",
+    "Offense": "AGG BATTERY/PEACE OFFICER"
+  },
+  {
+    "FileName": "Y51218_1.jpg",
+    "Offense": "METH DELIVERY/100<400 GRAMS"
+  },
+  {
     "FileName": "Y51457_1.jpg",
     "Offense": "CONSP MURDER/INTENT TO KILL/INJURE"
   },
   {
     "FileName": "Y51629_1.jpg",
     "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y51631_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "Y51884_1.jpg",
+    "Offense": "INVOL SEX SERV MINOR < 17"
   },
   {
     "FileName": "Y52186_1.jpg",
@@ -756,24 +2352,100 @@
     "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
+    "FileName": "Y52358_1.jpg",
+    "Offense": "METH DELIVERY/15<100 GRAMS"
+  },
+  {
+    "FileName": "Y52603_1.jpg",
+    "Offense": "PRED CRIM SEX ASLT/VICTIM <13"
+  },
+  {
+    "FileName": "Y52743_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y52905_1.jpg",
+    "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
+  },
+  {
+    "FileName": "Y53154_1.jpg",
+    "Offense": "POSSESSION OF METH/15<100GRAMS"
+  },
+  {
+    "FileName": "Y53391_1.jpg",
+    "Offense": "INVOL MANSLAUGHTER/FAMILY MBR"
+  },
+  {
     "FileName": "Y53395_1.jpg",
     "Offense": "ARMED ROBBERY/NO FIREARM"
+  },
+  {
+    "FileName": "Y53533_1.jpg",
+    "Offense": "PRED CRIM SEX ASLT/VICTIM <13"
   },
   {
     "FileName": "Y53649_1.jpg",
     "Offense": "METH DELIVERY/100<400 GRAMS"
   },
   {
+    "FileName": "Y54180_1.jpg",
+    "Offense": "METH DELIVERY/5<15 GRAMS"
+  },
+  {
     "FileName": "Y54578_1.jpg",
     "Offense": "METH DELIVERY/15<100 GRAMS"
+  },
+  {
+    "FileName": "Y54868_1.jpg",
+    "Offense": "DISMEMBERING A HUMAN BODY"
+  },
+  {
+    "FileName": "Y54885_1.jpg",
+    "Offense": "POSSESSION OF METH/400<900 GR"
+  },
+  {
+    "FileName": "Y54975_1.jpg",
+    "Offense": "MFG/DEL 15<100 GR COCA/ANALOG"
+  },
+  {
+    "FileName": "Y55025_1.jpg",
+    "Offense": "PRED CRIM SEX ASLT/VICTIM <13"
   },
   {
     "FileName": "Y55204_1.jpg",
     "Offense": "CRIMINAL SEX ASSAULT/CONSENT"
   },
   {
+    "FileName": "Y55219_1.jpg",
+    "Offense": "PERMIT SEXUAL ABUSE OF CHILD"
+  },
+  {
+    "FileName": "Y55416_1.jpg",
+    "Offense": "AGG DEL METH/PROTECTED/5<15 GR"
+  },
+  {
+    "FileName": "Y55417_1.jpg",
+    "Offense": "ARMED ROBBERY/NO FIREARM"
+  },
+  {
+    "FileName": "Y55485_1.jpg",
+    "Offense": "AGGRAVATED KIDNAPING/RANSOM"
+  },
+  {
+    "FileName": "Y55595_1.jpg",
+    "Offense": "CONTROLLED SUB TRAFFICKING"
+  },
+  {
     "FileName": "Y55663_1.jpg",
     "Offense": "METH DELIVERY/5<15 GRAMS"
+  },
+  {
+    "FileName": "Y55772_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
+  },
+  {
+    "FileName": "Y55899_1.jpg",
+    "Offense": "AGG FLEEING POLICE/21 MPH OVER"
   },
   {
     "FileName": "Y56116_1.jpg",
@@ -784,12 +2456,60 @@
     "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
   },
   {
+    "FileName": "Y56420_1.jpg",
+    "Offense": "ARMED ROBBERY/NO FIREARM"
+  },
+  {
     "FileName": "Y56874_1.jpg",
     "Offense": "ARSON/REAL/PERSONAL PROP>$150"
   },
   {
+    "FileName": "Y56990_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y57235_1.jpg",
+    "Offense": "AGG CRIM SX AB/>5 YR OLDER VIC"
+  },
+  {
+    "FileName": "Y57547_1.jpg",
+    "Offense": "ATTEMPT MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "Y57607_1.jpg",
+    "Offense": "MURDER/STRONG PROB KILL/INJURE"
+  },
+  {
+    "FileName": "Y57713_1.jpg",
+    "Offense": "MURDER/OTHER FORCIBLE FELONY"
+  },
+  {
+    "FileName": "Y57718_1.jpg",
+    "Offense": "VIO ORDER/PRIOR VIO OF ORDER"
+  },
+  {
+    "FileName": "Y57876_1.jpg",
+    "Offense": "ARSON/REAL/PERSONAL PROP>$150"
+  },
+  {
+    "FileName": "Y57974_1.jpg",
+    "Offense": "ARMED ROBBERY/NO FIREARM"
+  },
+  {
+    "FileName": "Y58875_1.jpg",
+    "Offense": "AGG DUI/DEATH OF ANOTHER"
+  },
+  {
     "FileName": "Y59054_1.jpg",
     "Offense": "ARMED ROBBERY/ARMED W/FIREARM"
+  },
+  {
+    "FileName": "Y59062_1.jpg",
+    "Offense": "2ND DEGREE MURDER/UNREASON"
+  },
+  {
+    "FileName": "Y59076_1.jpg",
+    "Offense": "AGG ID THEFT/$300-10K/60 YRS +"
   },
   {
     "FileName": "Y59079_1.jpg",
@@ -800,12 +2520,28 @@
     "Offense": "AGG FLEEING POLICE/21 MPH OVER"
   },
   {
+    "FileName": "Y59416_1.jpg",
+    "Offense": "CHILD PORN/POSS/MOVING DPTN"
+  },
+  {
     "FileName": "Y59760_1.jpg",
     "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
     "FileName": "Y60032_1.jpg",
     "Offense": "AGG DOMESTIC BATTERY/STRANGLE"
+  },
+  {
+    "FileName": "Y60134_1.jpg",
+    "Offense": "AGG BATTERY/DISCHARGE FIREARM"
+  },
+  {
+    "FileName": "Y60489_1.jpg",
+    "Offense": "AGG BATTERY/PEACE OFFICER"
+  },
+  {
+    "FileName": "Y60680_1.jpg",
+    "Offense": "AGG DUI/DEATH OF ANOTHER"
   },
   {
     "FileName": "Y60705_1.jpg",
@@ -824,8 +2560,20 @@
     "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
+    "FileName": "Y61009_1.jpg",
+    "Offense": "PRED CRIM SEX ASLT/VICTIM <13"
+  },
+  {
     "FileName": "Y61013_1.jpg",
     "Offense": "AGG DUI/ACCIDENT/DEATH"
+  },
+  {
+    "FileName": "Y61183_1.jpg",
+    "Offense": "POSSESSION OF METH/900+ GRAMS"
+  },
+  {
+    "FileName": "Y61203_1.jpg",
+    "Offense": "AGGRAVATED DOMESTIC BATTERY"
   },
   {
     "FileName": "Y61271_1.jpg",
@@ -840,8 +2588,16 @@
     "Offense": "POSSESSION OF METH/5<15 GRAMS"
   },
   {
+    "FileName": "Y61671_1.jpg",
+    "Offense": "METH DELIVERY/5<15 GRAMS"
+  },
+  {
     "FileName": "Y61684_1.jpg",
     "Offense": "AGG DISCHARGE FIREARM/OCC VEH"
+  },
+  {
+    "FileName": "Y61685_1.jpg",
+    "Offense": "RECEIVE/POSS/SELL STOLEN VEH"
   },
   {
     "FileName": "Y61772_1.jpg",
@@ -856,24 +2612,84 @@
     "Offense": "ARMED VIO/CATEGORY I WEAPON"
   },
   {
+    "FileName": "Y61877_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "Y61880_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "Y61913_1.jpg",
+    "Offense": "AGG DUI/DEATH OF ANOTHER"
+  },
+  {
     "FileName": "Y62022_1.jpg",
     "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "Y62160_1.jpg",
+    "Offense": "RESIDENTIAL BURGLARY"
+  },
+  {
+    "FileName": "Y62161_1.jpg",
+    "Offense": "AGG DUI/ACCIDENT/DEATH"
+  },
+  {
+    "FileName": "Y62231_1.jpg",
+    "Offense": "AGG CRIM SEX ABUSE/VICTIM <13"
+  },
+  {
+    "FileName": "Y62418_1.jpg",
+    "Offense": "POSSESSION OF STOLEN FIREARM"
   },
   {
     "FileName": "Y62529_1.jpg",
     "Offense": "AGG DUI/ACCIDENT/DEATH"
   },
   {
+    "FileName": "Y62721_1.jpg",
+    "Offense": "MFG/DEL 15<100 GR FENTANYL"
+  },
+  {
+    "FileName": "Y62725_1.jpg",
+    "Offense": "USE VEH/STRUCTURE/PROP/METH"
+  },
+  {
     "FileName": "Y62744_1.jpg",
     "Offense": "CHILD PORNOGRAPHY/VICTIM <13"
+  },
+  {
+    "FileName": "Y62924_1.jpg",
+    "Offense": "METH DELIVERY/15<100 GRAMS"
+  },
+  {
+    "FileName": "Y62932_1.jpg",
+    "Offense": "MFG/DEL 1<15 GR FENTANYL/ANLG"
+  },
+  {
+    "FileName": "Y63050_1.jpg",
+    "Offense": "INDECENT SOL/AGG CRIM SEX AB"
   },
   {
     "FileName": "Y63167_1.jpg",
     "Offense": "MURDER/STRONG PROB KILL/INJURE"
   },
   {
+    "FileName": "Y63234_1.jpg",
+    "Offense": "RESIDENTIAL BURGLARY"
+  },
+  {
     "FileName": "Y63236_1.jpg",
     "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y63334_1.jpg",
+    "Offense": "AGG DUI/DEATH OF ANOTHER"
+  },
+  {
+    "FileName": "Y63404_1.jpg",
+    "Offense": "BURGLARY"
   },
   {
     "FileName": "Y63406_1.jpg",
@@ -884,12 +2700,36 @@
     "Offense": "2ND DEGREE MURDER/PROVOCATION"
   },
   {
+    "FileName": "Y63436_1.jpg",
+    "Offense": "METH DELIVERY/15<100 GRAMS"
+  },
+  {
     "FileName": "Y63497_1.jpg",
     "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
+    "FileName": "Y63512_1.jpg",
+    "Offense": "AGG DISCHARGE FIREARM/OCC VEH"
+  },
+  {
+    "FileName": "Y63635_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y63637_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
+  },
+  {
+    "FileName": "Y63647_1.jpg",
+    "Offense": "METH DELIVERY/15<100 GRAMS"
+  },
+  {
     "FileName": "Y63648_1.jpg",
     "Offense": "AGG DUI/DEATH OF ANOTHER"
+  },
+  {
+    "FileName": "Y63740_1.jpg",
+    "Offense": "AGG CRIM SEX AB/VIC <18/FAMILY"
   },
   {
     "FileName": "Y63867_1.jpg",
@@ -904,6 +2744,10 @@
     "Offense": "DOMESTIC BTRY/BODILY HARM PRI"
   },
   {
+    "FileName": "Y64062_1.jpg",
+    "Offense": "AGG BATTERY/DISCHARGE FIREARM"
+  },
+  {
     "FileName": "Y64185_1.jpg",
     "Offense": "2ND DEGREE MURDER/UNREASON"
   },
@@ -914,6 +2758,22 @@
   {
     "FileName": "Y64209_1.jpg",
     "Offense": "METH DELIVERY/15<100 GRAMS"
+  },
+  {
+    "FileName": "Y64306_1.jpg",
+    "Offense": "ATTEMPT AGG BTRY/CHILD <13/PERM DISABL"
+  },
+  {
+    "FileName": "Y64307_1.jpg",
+    "Offense": "PERMIT SEXUAL ABUSE OF CHILD"
+  },
+  {
+    "FileName": "Y64309_1.jpg",
+    "Offense": "AGG BATT/HARM/POLICE/DOC/DHS"
+  },
+  {
+    "FileName": "Y64311_1.jpg",
+    "Offense": "RECKLESS HOMICIDE/ALC/DRUG"
   },
   {
     "FileName": "Y64367_1.jpg",
@@ -928,24 +2788,104 @@
     "Offense": "AGG BATTERY/PEACE OFFICER"
   },
   {
+    "FileName": "Y64462_1.jpg",
+    "Offense": "AGG DUI/DEATH OF ANOTHER"
+  },
+  {
+    "FileName": "Y64465_1.jpg",
+    "Offense": "POSSESSION OF METH/15<100GRAMS"
+  },
+  {
+    "FileName": "Y64474_1.jpg",
+    "Offense": "BURGLARY"
+  },
+  {
+    "FileName": "Y64530_1.jpg",
+    "Offense": "AGG DUI/ACCIDENT/DEATH"
+  },
+  {
     "FileName": "Y64596_1.jpg",
     "Offense": "AGG ID THEFT/$300-10K/60 YRS +"
+  },
+  {
+    "FileName": "Y64798_1.jpg",
+    "Offense": "PERMIT SEXUAL ABUSE OF CHILD"
   },
   {
     "FileName": "Y64804_1.jpg",
     "Offense": "POSSESSION OF METH/5<15 GRAMS"
   },
   {
+    "FileName": "Y64917_1.jpg",
+    "Offense": "AGGRAVATED KIDNAPING/RANSOM"
+  },
+  {
+    "FileName": "Y65105_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y65203_1.jpg",
+    "Offense": "CHILD PORN/REPRODUCE/MOV DPTN"
+  },
+  {
+    "FileName": "Y65295_1.jpg",
+    "Offense": "GIVE FALSE FIRE ALARM"
+  },
+  {
+    "FileName": "Y65405_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
     "FileName": "Y65502_1.jpg",
     "Offense": "10<15 OBJECTS/PARTS LSD/ANALOG"
+  },
+  {
+    "FileName": "Y65504_1.jpg",
+    "Offense": "AGG POSS/6-10 STOLEN FIREARMS"
+  },
+  {
+    "FileName": "Y65646_1.jpg",
+    "Offense": "BURGLARY"
   },
   {
     "FileName": "Y65654_1.jpg",
     "Offense": "AGG BTRY/CHIL <13/BOD HARM"
   },
   {
+    "FileName": "Y65727_1.jpg",
+    "Offense": "AGG BATTERY/PEACE OFFICER"
+  },
+  {
+    "FileName": "Y65759_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y65819_1.jpg",
+    "Offense": "AGG BATTERY/USE DEADLY WEAPON"
+  },
+  {
+    "FileName": "Y65824_1.jpg",
+    "Offense": "AGG BTRY/GREAT BOD HARM/PC OFF"
+  },
+  {
+    "FileName": "Y65928_1.jpg",
+    "Offense": "AGG DUI LIC SUSP OR REVOKED"
+  },
+  {
+    "FileName": "Y65950_1.jpg",
+    "Offense": "AGG DUI/3"
+  },
+  {
     "FileName": "Y66224_1.jpg",
     "Offense": "AGG CRIM SX AB/VIC 13<18/TRUST"
+  },
+  {
+    "FileName": "Y66234_1.jpg",
+    "Offense": "DRUG-INDUCED HOMICIDE"
+  },
+  {
+    "FileName": "Y66237_1.jpg",
+    "Offense": "AGG BATTERY/USE DEADLY WEAPON"
   },
   {
     "FileName": "Y66247_1.jpg",
@@ -960,6 +2900,18 @@
     "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
+    "FileName": "Y66356_1.jpg",
+    "Offense": "CONCEAL HOMICIDAL DEATH"
+  },
+  {
+    "FileName": "Y66483_1.jpg",
+    "Offense": "POSSESSION OF METH/100<400 GR"
+  },
+  {
+    "FileName": "Y66496_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
     "FileName": "Y66614_1.jpg",
     "Offense": "AGG BATTERY/GREAT BODILY HARM"
   },
@@ -968,8 +2920,40 @@
     "Offense": "CHILD ABDUCTN/CONCEAL/DETAIN"
   },
   {
+    "FileName": "Y66619_1.jpg",
+    "Offense": "RECEIVE/POSS/SELL STOLEN VEH"
+  },
+  {
+    "FileName": "Y66629_1.jpg",
+    "Offense": "BURGLARY W/O CAUSING DAMAGE"
+  },
+  {
+    "FileName": "Y66738_1.jpg",
+    "Offense": "MANU/DEL 10-15 GR HEROIN/ANLG"
+  },
+  {
+    "FileName": "Y66744_1.jpg",
+    "Offense": "AGG DUI/ACCIDENT/DEATH"
+  },
+  {
+    "FileName": "Y66752_1.jpg",
+    "Offense": "MANU/DEL 01-15 GR COCAINE/ANLG"
+  },
+  {
     "FileName": "Y66916_1.jpg",
     "Offense": "DOMESTIC BTRY/BODILY HARM PRI"
+  },
+  {
+    "FileName": "Y66919_1.jpg",
+    "Offense": "DOMESTIC BTRY/BODILY HARM PRI"
+  },
+  {
+    "FileName": "Y66922_1.jpg",
+    "Offense": "RESIDENTIAL ARSON"
+  },
+  {
+    "FileName": "Y66938_1.jpg",
+    "Offense": "BURGLARY"
   },
   {
     "FileName": "Y66972_1.jpg",
@@ -980,12 +2964,44 @@
     "Offense": "CRIM DMG/GOVT PROP/>$500-$10K"
   },
   {
+    "FileName": "Y66981_1.jpg",
+    "Offense": "IDENTITY THEFT/$2K-$10K"
+  },
+  {
+    "FileName": "Y66982_1.jpg",
+    "Offense": "AGG BATTERY/DISCHARGE FIREARM"
+  },
+  {
     "FileName": "Y66984_1.jpg",
     "Offense": "CHILD PORN/PERS/ANIM/MOV DPTN"
   },
   {
+    "FileName": "Y67066_1.jpg",
+    "Offense": "METH DELIVERY/15<100 GRAMS"
+  },
+  {
+    "FileName": "Y67084_1.jpg",
+    "Offense": "FELON POSS/USE FIREARM PRIOR"
+  },
+  {
+    "FileName": "Y67087_1.jpg",
+    "Offense": "AGG BTRY/CHILD <13/PERM DISABL"
+  },
+  {
+    "FileName": "Y67105_1.jpg",
+    "Offense": "CRIM DMG/GOVT PROP/<$500"
+  },
+  {
+    "FileName": "Y67185_1.jpg",
+    "Offense": "MFG/DEL 15<100 GR COCA/ANALOG"
+  },
+  {
     "FileName": "Y67207_1.jpg",
     "Offense": "2ND DEGREE MURDER/PROVOCATION"
+  },
+  {
+    "FileName": "Y67376_1.jpg",
+    "Offense": "RECKLESS HOMICIDE"
   },
   {
     "FileName": "Y67503_1.jpg",
@@ -996,6 +3012,26 @@
     "Offense": "RESIST/OBSTRUC OFFICER/INJURY"
   },
   {
+    "FileName": "Y67517_1.jpg",
+    "Offense": "AGG BATTERY/PEACE OFFICER"
+  },
+  {
+    "FileName": "Y67522_1.jpg",
+    "Offense": "VIO OFFEN/YOUTH/REGIS/IL"
+  },
+  {
+    "FileName": "Y67582_1.jpg",
+    "Offense": "PERMIT SEXUAL ABUSE OF CHILD"
+  },
+  {
+    "FileName": "Y67588_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y67589_1.jpg",
+    "Offense": "RESIDENTIAL ARSON"
+  },
+  {
     "FileName": "Y67592_1.jpg",
     "Offense": "VIOLATE STALKING NO CONTACT/2+"
   },
@@ -1004,16 +3040,52 @@
     "Offense": "METH DELIVERY/15<100 GRAMS"
   },
   {
+    "FileName": "Y67610_1.jpg",
+    "Offense": "AGG BATTERY/PEACE OFFICER"
+  },
+  {
+    "FileName": "Y67684_1.jpg",
+    "Offense": "ARSON/REAL/PERSONAL PROP>$150"
+  },
+  {
     "FileName": "Y67686_1.jpg",
     "Offense": "RESIDENTIAL ARSON"
+  },
+  {
+    "FileName": "Y67706_1.jpg",
+    "Offense": "POSS ELEC CONTRA PENAL INST"
+  },
+  {
+    "FileName": "Y67804_1.jpg",
+    "Offense": "TRAFFICKING FOR LABOR/BENEFITS"
+  },
+  {
+    "FileName": "Y67806_1.jpg",
+    "Offense": "AGG DUI/ACCIDENT/BODILY HARM"
+  },
+  {
+    "FileName": "Y67807_1.jpg",
+    "Offense": "THEFT/DISP MERCH/<$300/PRECONV"
   },
   {
     "FileName": "Y67811_1.jpg",
     "Offense": "MURDER/STRONG PROB KILL/INJURE"
   },
   {
+    "FileName": "Y67882_1.jpg",
+    "Offense": "ATTEMPT ROBBERY"
+  },
+  {
     "FileName": "Y67951_1.jpg",
     "Offense": "IDENTITY THEFT/KNOWS ID STOLEN"
+  },
+  {
+    "FileName": "Y67956_1.jpg",
+    "Offense": "MFG/DEL 15<100 GR COCA/ANALOG"
+  },
+  {
+    "FileName": "Y67958_1.jpg",
+    "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
     "FileName": "Y67973_1.jpg",
@@ -1024,12 +3096,28 @@
     "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
+    "FileName": "Y68059_1.jpg",
+    "Offense": "AGG BATTERY/GREAT BODILY HARM"
+  },
+  {
     "FileName": "Y68060_1.jpg",
     "Offense": "AGG FLEEING POLICE/21 MPH OVER"
   },
   {
     "FileName": "Y68068_1.jpg",
     "Offense": "AGG DUI/DEATH OF ANOTHER"
+  },
+  {
+    "FileName": "Y68069_1.jpg",
+    "Offense": "POSSESS 15<100 GRAMS COCAINE"
+  },
+  {
+    "FileName": "Y68190_1.jpg",
+    "Offense": "ATTEMPT RESIDENTIAL ARSON"
+  },
+  {
+    "FileName": "Y68191_1.jpg",
+    "Offense": "MANU/DEL 01-15 GR COCAINE/ANLG"
   },
   {
     "FileName": "Y68192_1.jpg",
@@ -1040,16 +3128,56 @@
     "Offense": "CHILD PORN/POSS FILM/PHOTOS"
   },
   {
+    "FileName": "Y68199_1.jpg",
+    "Offense": "BURGLARY"
+  },
+  {
     "FileName": "Y68294_1.jpg",
     "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
+  },
+  {
+    "FileName": "Y68297_1.jpg",
+    "Offense": "AGG VEH HIJACKING/WEAPON"
+  },
+  {
+    "FileName": "Y68306_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
     "FileName": "Y68307_1.jpg",
     "Offense": "METH DELIVERY/15<100 GRAMS"
   },
   {
+    "FileName": "Y68310_1.jpg",
+    "Offense": "AGG BATTERY/PEACE OFFICER"
+  },
+  {
+    "FileName": "Y68375_1.jpg",
+    "Offense": "AGG ROBBERY/INDICATE ARM W/FIR"
+  },
+  {
+    "FileName": "Y68399_1.jpg",
+    "Offense": "VEHICULAR HIJACKING"
+  },
+  {
+    "FileName": "Y68418_1.jpg",
+    "Offense": "AGG BATTERY/GREAT BODILY HARM"
+  },
+  {
     "FileName": "Y68435_1.jpg",
     "Offense": "AGG BATTERY/DISCHARGE FIREARM"
+  },
+  {
+    "FileName": "Y68539_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y68541_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
+    "FileName": "Y68544_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
     "FileName": "Y68548_1.jpg",
@@ -1060,8 +3188,16 @@
     "Offense": "THEFT CON INTENT <$500 PRIOR"
   },
   {
+    "FileName": "Y68592_1.jpg",
+    "Offense": "AGG DUI/DEATH OF ANOTHER"
+  },
+  {
     "FileName": "Y68646_1.jpg",
     "Offense": "AGG DISCHARGE FIREARM/OCC VEH"
+  },
+  {
+    "FileName": "Y68688_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
     "FileName": "Y68720_1.jpg",
@@ -1072,12 +3208,44 @@
     "Offense": "MURDER/INTENT TO KILL/INJURE"
   },
   {
+    "FileName": "Y68785_1.jpg",
+    "Offense": "FELON POSS/USE WEAPON/FIREARM"
+  },
+  {
     "FileName": "Y68806_1.jpg",
     "Offense": "AGG DUI/ACCIDENT/DEATH"
   },
   {
     "FileName": "Y68894_1.jpg",
     "Offense": "FAIL RETURN/FURLOUGH/DOC"
+  },
+  {
+    "FileName": "Y68899_1.jpg",
+    "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
+  },
+  {
+    "FileName": "Y68903_1.jpg",
+    "Offense": "AGG DOMESTIC BATTERY/STRANGLE"
+  },
+  {
+    "FileName": "Y68972_1.jpg",
+    "Offense": "AGG BATTERY/DISCHARGE FIREARM"
+  },
+  {
+    "FileName": "Y69025_1.jpg",
+    "Offense": "AGG DUI/ACCIDENT/BODILY HARM"
+  },
+  {
+    "FileName": "Y69032_1.jpg",
+    "Offense": "THEFT/DISP MERCH/<$300/PRECONV"
+  },
+  {
+    "FileName": "Y69034_1.jpg",
+    "Offense": "CHILD PORN/POSS/MOVING DPTN"
+  },
+  {
+    "FileName": "Y69146_1.jpg",
+    "Offense": "INVOL SEX SERV MINOR < 17"
   },
   {
     "FileName": "Y69148_1.jpg",
@@ -1088,12 +3256,64 @@
     "Offense": "ATTEMPT (AGGR ARSON)"
   },
   {
+    "FileName": "Y69250_1.jpg",
+    "Offense": "AGGRAVATED DOMESTIC BATTERY"
+  },
+  {
+    "FileName": "Y69255_1.jpg",
+    "Offense": "CHILD PORN/REPRODUCE/MOV DPTN"
+  },
+  {
+    "FileName": "Y69260_1.jpg",
+    "Offense": "INVOL MANSLAUGHTER/FAMILY MBR"
+  },
+  {
     "FileName": "Y69271_1.jpg",
     "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
   },
   {
+    "FileName": "Y69288_1.jpg",
+    "Offense": "AGG DUI/3RD+"
+  },
+  {
+    "FileName": "Y69290_1.jpg",
+    "Offense": "AGG BATTERY/PEACE OFFICER"
+  },
+  {
+    "FileName": "Y69292_1.jpg",
+    "Offense": "AGG UNLAWFUL USE OF WEAPON/VEH"
+  },
+  {
+    "FileName": "Y69330_1.jpg",
+    "Offense": "PRED CRIM SEX ASLT/VICTIM <13"
+  },
+  {
+    "FileName": "Y69333_1.jpg",
+    "Offense": "CHILD PORN/REPRODUCE/MOV DPTN"
+  },
+  {
+    "FileName": "Y69344_1.jpg",
+    "Offense": "CHILD PORN/MOVING DEPICTION"
+  },
+  {
+    "FileName": "Y69373_1.jpg",
+    "Offense": "POSSESSION OF METH/15<100GRAMS"
+  },
+  {
+    "FileName": "Y69375_1.jpg",
+    "Offense": "AGG DISCHARGE FIREARM/OCC BLDG"
+  },
+  {
+    "FileName": "Y69379_1.jpg",
+    "Offense": "POSSESSION OF METH< 5 GRAMS"
+  },
+  {
     "FileName": "Y69386_1.jpg",
     "Offense": "METH DELIVERY/15<100 GRAMS"
+  },
+  {
+    "FileName": "Y69475_1.jpg",
+    "Offense": "MANU/DEL 01-15 GR COCAINE/ANLG"
   },
   {
     "FileName": "Y69476_1.jpg",
@@ -1104,6 +3324,14 @@
     "Offense": "ATTEMPT AGG BATTERY/PEACE OFFICER"
   },
   {
+    "FileName": "Y69525_1.jpg",
+    "Offense": "AGG DUI/ACCIDENT/DEATH"
+  },
+  {
+    "FileName": "Y69528_1.jpg",
+    "Offense": "AGGRAVATED BATTERY/MERCHANT"
+  },
+  {
     "FileName": "Y69610_1.jpg",
     "Offense": "METH DELIVERY/5<15 GRAMS"
   },
@@ -1112,8 +3340,20 @@
     "Offense": "AGG DUI/ACCIDENT/DEATH"
   },
   {
+    "FileName": "Y69615_1.jpg",
+    "Offense": "AGG ASLT/OP MOTOR VEH/STRUCK"
+  },
+  {
     "FileName": "Y69617_1.jpg",
     "Offense": "AGG DUI/ACCIDENT/DEATH"
+  },
+  {
+    "FileName": "Y69666_1.jpg",
+    "Offense": "ATTEMPT ARMED ROBBERY/NO FIREARM"
+  },
+  {
+    "FileName": "Y69695_1.jpg",
+    "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
   },
   {
     "FileName": "Y69699_1.jpg",
@@ -1124,15 +3364,43 @@
     "Offense": "POSSESSION OF METH< 5 GRAMS"
   },
   {
+    "FileName": "Y69815_1.jpg",
+    "Offense": "METH DELIVERY<5 GRAMS"
+  },
+  {
     "FileName": "Y69818_1.jpg",
     "Offense": "GROOMING"
+  },
+  {
+    "FileName": "Y69832_1.jpg",
+    "Offense": "AGG UNLAWFUL USE OF WEAPON/VEH"
   },
   {
     "FileName": "Y69840_1.jpg",
     "Offense": "AGG BATTERY/DISCHARGE FIREARM"
   },
   {
+    "FileName": "Y69843_1.jpg",
+    "Offense": "AGG DUI/ACCIDENT/DEATH"
+  },
+  {
+    "FileName": "Y69909_1.jpg",
+    "Offense": "POSS FIR/FOID NO ISSUE/NO ELIG"
+  },
+  {
+    "FileName": "Y69925_1.jpg",
+    "Offense": "INVOL MANSLAUGHTER/FAMILY MBR"
+  },
+  {
+    "FileName": "Y70020_1.jpg",
+    "Offense": "BURGLARY"
+  },
+  {
     "FileName": "Y70129_1.jpg",
     "Offense": "POSSESSION OF METH/5<15 GRAMS"
+  },
+  {
+    "FileName": "Y70130_1.jpg",
+    "Offense": "POSS AMT CON SUB EXCEPT(A)/(D)"
   }
 ]
